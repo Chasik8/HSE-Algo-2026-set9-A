@@ -1,0 +1,723 @@
+Эмпирический анализ алгоритмов сортировки строк
+ID CodeForces: A1m(374542127), A1q(374542316), A1r(374543132), A1rq(374543320)
+
+N=100 (Случайные)
+  QUICKSORT | 0.63 мс | 14356 ср.
+  MERGESORT | 0.32 мс | 602 ср.
+  STRING QUICKSORT | 0.14 мс | 645 ср.
+  STRING MERGESORT (LCP) | 0.21 мс | 602 ср.
+  MSD RADIX SORT | 0.15 мс | 0 ср.
+  MSD RADIX + QUICK | 0.09 мс | 60 ср.
+
+N=100 (Обратно отсорт.)
+  QUICKSORT | 0.54 мс | 14821 ср.
+  MERGESORT | 0.16 мс | 598 ср.
+  STRING QUICKSORT | 0.06 мс | 560 ср.
+  STRING MERGESORT (LCP) | 0.16 мс | 598 ср.
+  MSD RADIX SORT | 0.10 мс | 0 ср.
+  MSD RADIX + QUICK | 0.08 мс | 339 ср.
+
+N=100 (Почти отсорт.)
+  QUICKSORT | 0.44 мс | 13829 ср.
+  MERGESORT | 0.27 мс | 793 ср.
+  STRING QUICKSORT | 0.11 мс | 557 ср.
+  STRING MERGESORT (LCP) | 0.35 мс | 793 ср.
+  MSD RADIX SORT | 0.16 мс | 0 ср.
+  MSD RADIX + QUICK | 0.14 мс | 291 ср.
+
+N=200 (Случайные)
+  QUICKSORT | 1.23 мс | 29521 ср.
+  MERGESORT | 0.36 мс | 1488 ср.
+  STRING QUICKSORT | 0.15 мс | 1376 ср.
+  STRING MERGESORT (LCP) | 0.37 мс | 1488 ср.
+  MSD RADIX SORT | 0.18 мс | 0 ср.
+  MSD RADIX + QUICK | 0.15 мс | 200 ср.
+
+N=200 (Обратно отсорт.)
+  QUICKSORT | 0.93 мс | 29745 ср.
+  MERGESORT | 0.36 мс | 1306 ср.
+  STRING QUICKSORT | 0.12 мс | 1303 ср.
+  STRING MERGESORT (LCP) | 0.32 мс | 1306 ср.
+  MSD RADIX SORT | 0.22 мс | 0 ср.
+  MSD RADIX + QUICK | 0.18 мс | 734 ср.
+
+N=200 (Почти отсорт.)
+  QUICKSORT | 0.97 мс | 26969 ср.
+  MERGESORT | 0.54 мс | 1780 ср.
+  STRING QUICKSORT | 0.15 мс | 1440 ср.
+  STRING MERGESORT (LCP) | 0.40 мс | 1780 ср.
+  MSD RADIX SORT | 0.17 мс | 0 ср.
+  MSD RADIX + QUICK | 0.13 мс | 620 ср.
+
+N=300 (Случайные)
+  QUICKSORT | 1.40 мс | 45404 ср.
+  MERGESORT | 0.63 мс | 2504 ср.
+  STRING QUICKSORT | 0.22 мс | 2236 ср.
+  STRING MERGESORT (LCP) | 0.60 мс | 2504 ср.
+  MSD RADIX SORT | 0.25 мс | 0 ср.
+  MSD RADIX + QUICK | 0.18 мс | 421 ср.
+
+N=300 (Обратно отсорт.)
+  QUICKSORT | 1.25 мс | 40674 ср.
+  MERGESORT | 0.49 мс | 2045 ср.
+  STRING QUICKSORT | 0.20 мс | 2096 ср.
+  STRING MERGESORT (LCP) | 0.53 мс | 2045 ср.
+  MSD RADIX SORT | 0.28 мс | 0 ср.
+  MSD RADIX + QUICK | 0.24 мс | 1080 ср.
+
+N=300 (Почти отсорт.)
+  QUICKSORT | 1.71 мс | 39704 ср.
+  MERGESORT | 1.04 мс | 2921 ср.
+  STRING QUICKSORT | 0.22 мс | 2231 ср.
+  STRING MERGESORT (LCP) | 0.72 мс | 2921 ср.
+  MSD RADIX SORT | 0.42 мс | 0 ср.
+  MSD RADIX + QUICK | 0.29 мс | 989 ср.
+
+N=400 (Случайные)
+  QUICKSORT | 1.81 мс | 58724 ср.
+  MERGESORT | 0.77 мс | 3658 ср.
+  STRING QUICKSORT | 0.32 мс | 3045 ср.
+  STRING MERGESORT (LCP) | 0.84 мс | 3658 ср.
+  MSD RADIX SORT | 0.31 мс | 0 ср.
+  MSD RADIX + QUICK | 0.23 мс | 701 ср.
+
+N=400 (Обратно отсорт.)
+  QUICKSORT | 1.52 мс | 58370 ср.
+  MERGESORT | 0.71 мс | 2836 ср.
+  STRING QUICKSORT | 0.27 мс | 2807 ср.
+  STRING MERGESORT (LCP) | 0.79 мс | 2836 ср.
+  MSD RADIX SORT | 0.64 мс | 0 ср.
+  MSD RADIX + QUICK | 0.30 мс | 1466 ср.
+
+N=400 (Почти отсорт.)
+  QUICKSORT | 1.91 мс | 60850 ср.
+  MERGESORT | 0.92 мс | 3947 ср.
+  STRING QUICKSORT | 0.29 мс | 2947 ср.
+  STRING MERGESORT (LCP) | 0.82 мс | 3947 ср.
+  MSD RADIX SORT | 0.36 мс | 0 ср.
+  MSD RADIX + QUICK | 0.30 мс | 1319 ср.
+
+N=500 (Случайные)
+  QUICKSORT | 2.18 мс | 74100 ср.
+  MERGESORT | 1.02 мс | 4831 ср.
+  STRING QUICKSORT | 0.44 мс | 3967 ср.
+  STRING MERGESORT (LCP) | 1.10 мс | 4831 ср.
+  MSD RADIX SORT | 0.41 мс | 0 ср.
+  MSD RADIX + QUICK | 0.30 мс | 1014 ср.
+
+N=500 (Обратно отсорт.)
+  QUICKSORT | 1.67 мс | 60843 ср.
+  MERGESORT | 0.88 мс | 3736 ср.
+  STRING QUICKSORT | 0.35 мс | 3626 ср.
+  STRING MERGESORT (LCP) | 0.95 мс | 3736 ср.
+  MSD RADIX SORT | 0.48 мс | 0 ср.
+  MSD RADIX + QUICK | 0.41 мс | 1857 ср.
+
+N=500 (Почти отсорт.)
+  QUICKSORT | 2.07 мс | 71382 ср.
+  MERGESORT | 1.02 мс | 4969 ср.
+  STRING QUICKSORT | 0.37 мс | 3771 ср.
+  STRING MERGESORT (LCP) | 1.08 мс | 4969 ср.
+  MSD RADIX SORT | 0.46 мс | 0 ср.
+  MSD RADIX + QUICK | 0.37 мс | 1684 ср.
+
+N=600 (Случайные)
+  QUICKSORT | 3.19 мс | 89912 ср.
+  MERGESORT | 1.66 мс | 6115 ср.
+  STRING QUICKSORT | 0.53 мс | 5486 ср.
+  STRING MERGESORT (LCP) | 1.30 мс | 6115 ср.
+  MSD RADIX SORT | 0.45 мс | 0 ср.
+  MSD RADIX + QUICK | 0.41 мс | 1354 ср.
+
+N=600 (Обратно отсорт.)
+  QUICKSORT | 2.27 мс | 79603 ср.
+  MERGESORT | 1.28 мс | 4485 ср.
+  STRING QUICKSORT | 0.42 мс | 4431 ср.
+  STRING MERGESORT (LCP) | 1.15 мс | 4485 ср.
+  MSD RADIX SORT | 0.58 мс | 0 ср.
+  MSD RADIX + QUICK | 0.48 мс | 2249 ср.
+
+N=600 (Почти отсорт.)
+  QUICKSORT | 2.38 мс | 83282 ср.
+  MERGESORT | 1.21 мс | 6388 ср.
+  STRING QUICKSORT | 0.47 мс | 4674 ср.
+  STRING MERGESORT (LCP) | 1.45 мс | 6388 ср.
+  MSD RADIX SORT | 0.55 мс | 0 ср.
+  MSD RADIX + QUICK | 0.46 мс | 2042 ср.
+
+N=700 (Случайные)
+  QUICKSORT | 3.08 мс | 104378 ср.
+  MERGESORT | 1.53 мс | 7449 ср.
+  STRING QUICKSORT | 0.60 мс | 5853 ср.
+  STRING MERGESORT (LCP) | 1.71 мс | 7449 ср.
+  MSD RADIX SORT | 0.70 мс | 0 ср.
+  MSD RADIX + QUICK | 0.56 мс | 1673 ср.
+
+N=700 (Обратно отсорт.)
+  QUICKSORT | 3.34 мс | 103675 ср.
+  MERGESORT | 1.56 мс | 5219 ср.
+  STRING QUICKSORT | 0.53 мс | 5414 ср.
+  STRING MERGESORT (LCP) | 1.48 мс | 5219 ср.
+  MSD RADIX SORT | 0.67 мс | 0 ср.
+  MSD RADIX + QUICK | 0.55 мс | 2603 ср.
+
+N=700 (Почти отсорт.)
+  QUICKSORT | 2.87 мс | 98904 ср.
+  MERGESORT | 1.72 мс | 7644 ср.
+  STRING QUICKSORT | 1.03 мс | 5324 ср.
+  STRING MERGESORT (LCP) | 2.53 мс | 7644 ср.
+  MSD RADIX SORT | 0.82 мс | 0 ср.
+  MSD RADIX + QUICK | 0.59 мс | 2394 ср.
+
+N=800 (Случайные)
+  QUICKSORT | 3.60 мс | 122439 ср.
+  MERGESORT | 1.83 мс | 8805 ср.
+  STRING QUICKSORT | 0.75 мс | 7086 ср.
+  STRING MERGESORT (LCP) | 1.95 мс | 8805 ср.
+  MSD RADIX SORT | 0.67 мс | 0 ср.
+  MSD RADIX + QUICK | 0.55 мс | 2059 ср.
+
+N=800 (Обратно отсорт.)
+  QUICKSORT | 3.24 мс | 119220 ср.
+  MERGESORT | 1.52 мс | 6078 ср.
+  STRING QUICKSORT | 0.63 мс | 6381 ср.
+  STRING MERGESORT (LCP) | 1.63 мс | 6078 ср.
+  MSD RADIX SORT | 0.77 мс | 0 ср.
+  MSD RADIX + QUICK | 0.81 мс | 2953 ср.
+
+N=800 (Почти отсорт.)
+  QUICKSORT | 3.33 мс | 117296 ср.
+  MERGESORT | 1.69 мс | 8946 ср.
+  STRING QUICKSORT | 0.73 мс | 7435 ср.
+  STRING MERGESORT (LCP) | 1.85 мс | 8946 ср.
+  MSD RADIX SORT | 0.74 мс | 0 ср.
+  MSD RADIX + QUICK | 0.61 мс | 2761 ср.
+
+N=900 (Случайные)
+  QUICKSORT | 3.93 мс | 135337 ср.
+  MERGESORT | 2.09 мс | 10185 ср.
+  STRING QUICKSORT | 0.88 мс | 8425 ср.
+  STRING MERGESORT (LCP) | 2.50 мс | 10185 ср.
+  MSD RADIX SORT | 1.19 мс | 0 ср.
+  MSD RADIX + QUICK | 0.64 мс | 2475 ср.
+
+N=900 (Обратно отсорт.)
+  QUICKSORT | 3.26 мс | 122012 ср.
+  MERGESORT | 1.98 мс | 7001 ср.
+  STRING QUICKSORT | 0.71 мс | 7275 ср.
+  STRING MERGESORT (LCP) | 1.82 мс | 7001 ср.
+  MSD RADIX SORT | 0.84 мс | 0 ср.
+  MSD RADIX + QUICK | 0.69 мс | 3290 ср.
+
+N=900 (Почти отсорт.)
+  QUICKSORT | 4.16 мс | 134070 ср.
+  MERGESORT | 1.93 мс | 10306 ср.
+  STRING QUICKSORT | 0.73 мс | 7425 ср.
+  STRING MERGESORT (LCP) | 2.14 мс | 10306 ср.
+  MSD RADIX SORT | 0.83 мс | 0 ср.
+  MSD RADIX + QUICK | 0.70 мс | 3137 ср.
+
+N=1000 (Случайные)
+  QUICKSORT | 4.50 мс | 151783 ср.
+  MERGESORT | 2.30 мс | 11557 ср.
+  STRING QUICKSORT | 1.04 мс | 10021 ср.
+  STRING MERGESORT (LCP) | 2.42 мс | 11557 ср.
+  MSD RADIX SORT | 0.86 мс | 0 ср.
+  MSD RADIX + QUICK | 0.69 мс | 2915 ср.
+
+N=1000 (Обратно отсорт.)
+  QUICKSORT | 3.34 мс | 122222 ср.
+  MERGESORT | 1.93 мс | 7942 ср.
+  STRING QUICKSORT | 0.78 мс | 8097 ср.
+  STRING MERGESORT (LCP) | 2.07 мс | 7942 ср.
+  MSD RADIX SORT | 0.94 мс | 0 ср.
+  MSD RADIX + QUICK | 0.78 мс | 3664 ср.
+
+N=1000 (Почти отсорт.)
+  QUICKSORT | 4.31 мс | 148820 ср.
+  MERGESORT | 2.16 мс | 11348 ср.
+  STRING QUICKSORT | 0.84 мс | 8534 ср.
+  STRING MERGESORT (LCP) | 2.31 мс | 11348 ср.
+  MSD RADIX SORT | 0.92 мс | 0 ср.
+  MSD RADIX + QUICK | 0.76 мс | 3502 ср.
+
+N=1100 (Случайные)
+  QUICKSORT | 4.93 мс | 169250 ср.
+  MERGESORT | 2.97 мс | 13074 ср.
+  STRING QUICKSORT | 1.13 мс | 10704 ср.
+  STRING MERGESORT (LCP) | 3.03 мс | 13074 ср.
+  MSD RADIX SORT | 0.88 мс | 0 ср.
+  MSD RADIX + QUICK | 0.78 мс | 3246 ср.
+
+N=1100 (Обратно отсорт.)
+  QUICKSORT | 3.94 мс | 143737 ср.
+  MERGESORT | 2.22 мс | 8772 ср.
+  STRING QUICKSORT | 0.88 мс | 9008 ср.
+  STRING MERGESORT (LCP) | 2.29 мс | 8772 ср.
+  MSD RADIX SORT | 1.52 мс | 0 ср.
+  MSD RADIX + QUICK | 1.25 мс | 4024 ср.
+
+N=1100 (Почти отсорт.)
+  QUICKSORT | 5.75 мс | 161990 ср.
+  MERGESORT | 2.46 мс | 12913 ср.
+  STRING QUICKSORT | 0.92 мс | 9368 ср.
+  STRING MERGESORT (LCP) | 2.65 мс | 12913 ср.
+  MSD RADIX SORT | 1.03 мс | 0 ср.
+  MSD RADIX + QUICK | 0.86 мс | 3894 ср.
+
+N=1200 (Случайные)
+  QUICKSORT | 5.42 мс | 183062 ср.
+  MERGESORT | 2.78 мс | 14521 ср.
+  STRING QUICKSORT | 1.23 мс | 11348 ср.
+  STRING MERGESORT (LCP) | 3.22 мс | 14521 ср.
+  MSD RADIX SORT | 0.98 мс | 0 ср.
+  MSD RADIX + QUICK | 0.90 мс | 3792 ср.
+
+N=1200 (Обратно отсорт.)
+  QUICKSORT | 4.36 мс | 159479 ср.
+  MERGESORT | 2.38 мс | 9566 ср.
+  STRING QUICKSORT | 0.99 мс | 10010 ср.
+  STRING MERGESORT (LCP) | 2.62 мс | 9566 ср.
+  MSD RADIX SORT | 1.11 мс | 0 ср.
+  MSD RADIX + QUICK | 0.93 мс | 4407 ср.
+
+N=1200 (Почти отсорт.)
+  QUICKSORT | 5.20 мс | 178719 ср.
+  MERGESORT | 2.73 мс | 14438 ср.
+  STRING QUICKSORT | 1.13 мс | 11420 ср.
+  STRING MERGESORT (LCP) | 2.89 мс | 14438 ср.
+  MSD RADIX SORT | 1.12 мс | 0 ср.
+  MSD RADIX + QUICK | 0.92 мс | 4289 ср.
+
+N=1300 (Случайные)
+  QUICKSORT | 5.90 мс | 198505 ср.
+  MERGESORT | 3.17 мс | 16103 ср.
+  STRING QUICKSORT | 1.33 мс | 13343 ср.
+  STRING MERGESORT (LCP) | 3.46 мс | 16103 ср.
+  MSD RADIX SORT | 1.25 мс | 0 ср.
+  MSD RADIX + QUICK | 0.99 мс | 4266 ср.
+
+N=1300 (Обратно отсорт.)
+  QUICKSORT | 5.17 мс | 180714 ср.
+  MERGESORT | 2.60 мс | 10412 ср.
+  STRING QUICKSORT | 1.12 мс | 10869 ср.
+  STRING MERGESORT (LCP) | 2.92 мс | 10412 ср.
+  MSD RADIX SORT | 1.44 мс | 0 ср.
+  MSD RADIX + QUICK | 1.05 мс | 4792 ср.
+
+N=1300 (Почти отсорт.)
+  QUICKSORT | 5.50 мс | 190208 ср.
+  MERGESORT | 3.34 мс | 16040 ср.
+  STRING QUICKSORT | 1.11 мс | 11443 ср.
+  STRING MERGESORT (LCP) | 3.21 мс | 16040 ср.
+  MSD RADIX SORT | 1.42 мс | 0 ср.
+  MSD RADIX + QUICK | 1.55 мс | 4695 ср.
+
+N=1400 (Случайные)
+  QUICKSORT | 6.94 мс | 220767 ср.
+  MERGESORT | 4.09 мс | 17650 ср.
+  STRING QUICKSORT | 1.43 мс | 14641 ср.
+  STRING MERGESORT (LCP) | 4.42 мс | 17650 ср.
+  MSD RADIX SORT | 1.92 мс | 0 ср.
+  MSD RADIX + QUICK | 1.26 мс | 4808 ср.
+
+N=1400 (Обратно отсорт.)
+  QUICKSORT | 5.37 мс | 204803 ср.
+  MERGESORT | 2.79 мс | 11164 ср.
+  STRING QUICKSORT | 1.16 мс | 11941 ср.
+  STRING MERGESORT (LCP) | 3.02 мс | 11164 ср.
+  MSD RADIX SORT | 1.31 мс | 0 ср.
+  MSD RADIX + QUICK | 1.12 мс | 5139 ср.
+
+N=1400 (Почти отсорт.)
+  QUICKSORT | 5.96 мс | 203136 ср.
+  MERGESORT | 3.24 мс | 17355 ср.
+  STRING QUICKSORT | 1.18 мс | 12089 ср.
+  STRING MERGESORT (LCP) | 3.89 мс | 17355 ср.
+  MSD RADIX SORT | 1.33 мс | 0 ср.
+  MSD RADIX + QUICK | 1.08 мс | 5102 ср.
+
+N=1500 (Случайные)
+  QUICKSORT | 6.69 мс | 229431 ср.
+  MERGESORT | 3.68 мс | 19196 ср.
+  STRING QUICKSORT | 1.81 мс | 15569 ср.
+  STRING MERGESORT (LCP) | 3.94 мс | 19196 ср.
+  MSD RADIX SORT | 1.26 мс | 0 ср.
+  MSD RADIX + QUICK | 1.16 мс | 5203 ср.
+
+N=1500 (Обратно отсорт.)
+  QUICKSORT | 6.34 мс | 231232 ср.
+  MERGESORT | 3.23 мс | 12202 ср.
+  STRING QUICKSORT | 1.36 мс | 12975 ср.
+  STRING MERGESORT (LCP) | 4.05 мс | 12202 ср.
+  MSD RADIX SORT | 1.65 мс | 0 ср.
+  MSD RADIX + QUICK | 1.17 мс | 5537 ср.
+
+N=1500 (Почти отсорт.)
+  QUICKSORT | 6.04 мс | 213905 ср.
+  MERGESORT | 3.53 мс | 18779 ср.
+  STRING QUICKSORT | 1.30 мс | 13216 ср.
+  STRING MERGESORT (LCP) | 3.80 мс | 18779 ср.
+  MSD RADIX SORT | 1.39 мс | 0 ср.
+  MSD RADIX + QUICK | 1.20 мс | 5549 ср.
+
+N=1600 (Случайные)
+  QUICKSORT | 7.34 мс | 242750 ср.
+  MERGESORT | 3.96 мс | 20735 ср.
+  STRING QUICKSORT | 1.72 мс | 16983 ср.
+  STRING MERGESORT (LCP) | 4.18 мс | 20735 ср.
+  MSD RADIX SORT | 1.37 мс | 0 ср.
+  MSD RADIX + QUICK | 1.51 мс | 5809 ср.
+
+N=1600 (Обратно отсорт.)
+  QUICKSORT | 6.81 мс | 234428 ср.
+  MERGESORT | 3.22 мс | 12988 ср.
+  STRING QUICKSORT | 1.38 мс | 13918 ср.
+  STRING MERGESORT (LCP) | 3.48 мс | 12988 ср.
+  MSD RADIX SORT | 1.49 мс | 0 ср.
+  MSD RADIX + QUICK | 1.25 мс | 5904 ср.
+
+N=1600 (Почти отсорт.)
+  QUICKSORT | 8.25 мс | 236545 ср.
+  MERGESORT | 3.94 мс | 20278 ср.
+  STRING QUICKSORT | 1.73 мс | 14827 ср.
+  STRING MERGESORT (LCP) | 4.10 мс | 20278 ср.
+  MSD RADIX SORT | 1.52 мс | 0 ср.
+  MSD RADIX + QUICK | 1.25 мс | 5960 ср.
+
+N=1700 (Случайные)
+  QUICKSORT | 7.92 мс | 262086 ср.
+  MERGESORT | 4.51 мс | 22315 ср.
+  STRING QUICKSORT | 1.65 мс | 16321 ср.
+  STRING MERGESORT (LCP) | 4.52 мс | 22315 ср.
+  MSD RADIX SORT | 1.71 мс | 0 ср.
+  MSD RADIX + QUICK | 1.59 мс | 6411 ср.
+
+N=1700 (Обратно отсорт.)
+  QUICKSORT | 6.93 мс | 239914 ср.
+  MERGESORT | 3.51 мс | 13884 ср.
+  STRING QUICKSORT | 1.49 мс | 15032 ср.
+  STRING MERGESORT (LCP) | 3.79 мс | 13884 ср.
+  MSD RADIX SORT | 1.60 мс | 0 ср.
+  MSD RADIX + QUICK | 1.40 мс | 6283 ср.
+
+N=1700 (Почти отсорт.)
+  QUICKSORT | 8.13 мс | 251719 ср.
+  MERGESORT | 4.16 мс | 21772 ср.
+  STRING QUICKSORT | 1.54 мс | 15299 ср.
+  STRING MERGESORT (LCP) | 4.95 мс | 21772 ср.
+  MSD RADIX SORT | 1.78 мс | 0 ср.
+  MSD RADIX + QUICK | 1.44 мс | 6327 ср.
+
+N=1800 (Случайные)
+  QUICKSORT | 8.90 мс | 274884 ср.
+  MERGESORT | 4.59 мс | 23968 ср.
+  STRING QUICKSORT | 2.05 мс | 19699 ср.
+  STRING MERGESORT (LCP) | 5.80 мс | 23968 ср.
+  MSD RADIX SORT | 1.76 мс | 0 ср.
+  MSD RADIX + QUICK | 1.84 мс | 6896 ср.
+
+N=1800 (Обратно отсорт.)
+  QUICKSORT | 7.89 мс | 245924 ср.
+  MERGESORT | 3.98 мс | 14908 ср.
+  STRING QUICKSORT | 1.82 мс | 16024 ср.
+  STRING MERGESORT (LCP) | 5.22 мс | 14908 ср.
+  MSD RADIX SORT | 2.38 мс | 0 ср.
+  MSD RADIX + QUICK | 1.76 мс | 6652 ср.
+
+N=1800 (Почти отсорт.)
+  QUICKSORT | 8.25 мс | 269601 ср.
+  MERGESORT | 4.44 мс | 23256 ср.
+  STRING QUICKSORT | 1.62 мс | 16105 ср.
+  STRING MERGESORT (LCP) | 4.84 мс | 23256 ср.
+  MSD RADIX SORT | 2.02 мс | 0 ср.
+  MSD RADIX + QUICK | 1.59 мс | 6738 ср.
+
+N=1900 (Случайные)
+  QUICKSORT | 9.19 мс | 294335 ср.
+  MERGESORT | 4.80 мс | 25552 ср.
+  STRING QUICKSORT | 2.15 мс | 21253 ср.
+  STRING MERGESORT (LCP) | 5.23 мс | 25552 ср.
+  MSD RADIX SORT | 1.73 мс | 0 ср.
+  MSD RADIX + QUICK | 1.67 мс | 7568 ср.
+
+N=1900 (Обратно отсорт.)
+  QUICKSORT | 7.22 мс | 241850 ср.
+  MERGESORT | 5.06 мс | 15885 ср.
+  STRING QUICKSORT | 1.79 мс | 17035 ср.
+  STRING MERGESORT (LCP) | 5.47 мс | 15885 ср.
+  MSD RADIX SORT | 1.82 мс | 0 ср.
+  MSD RADIX + QUICK | 1.54 мс | 7036 ср.
+
+N=1900 (Почти отсорт.)
+  QUICKSORT | 9.21 мс | 286756 ср.
+  MERGESORT | 4.86 мс | 24609 ср.
+  STRING QUICKSORT | 1.96 мс | 18203 ср.
+  STRING MERGESORT (LCP) | 4.98 мс | 24609 ср.
+  MSD RADIX SORT | 1.80 мс | 0 ср.
+  MSD RADIX + QUICK | 2.07 мс | 7136 ср.
+
+N=2000 (Случайные)
+  QUICKSORT | 9.56 мс | 311877 ср.
+  MERGESORT | 5.29 мс | 27148 ср.
+  STRING QUICKSORT | 2.17 мс | 21519 ср.
+  STRING MERGESORT (LCP) | 5.56 мс | 27148 ср.
+  MSD RADIX SORT | 1.81 мс | 0 ср.
+  MSD RADIX + QUICK | 1.69 мс | 8101 ср.
+
+N=2000 (Обратно отсорт.)
+  QUICKSORT | 6.72 мс | 242051 ср.
+  MERGESORT | 4.54 мс | 17014 ср.
+  STRING QUICKSORT | 1.98 мс | 18031 ср.
+  STRING MERGESORT (LCP) | 5.16 мс | 17014 ср.
+  MSD RADIX SORT | 1.90 мс | 0 ср.
+  MSD RADIX + QUICK | 1.53 мс | 7405 ср.
+
+N=2000 (Почти отсорт.)
+  QUICKSORT | 8.51 мс | 294077 ср.
+  MERGESORT | 4.88 мс | 25822 ср.
+  STRING QUICKSORT | 2.01 мс | 18512 ср.
+  STRING MERGESORT (LCP) | 5.50 мс | 25822 ср.
+  MSD RADIX SORT | 1.87 мс | 0 ср.
+  MSD RADIX + QUICK | 1.77 мс | 7543 ср.
+
+N=2100 (Случайные)
+  QUICKSORT | 10.20 мс | 331096 ср.
+  MERGESORT | 5.34 мс | 28834 ср.
+  STRING QUICKSORT | 2.41 мс | 24093 ср.
+  STRING MERGESORT (LCP) | 5.85 мс | 28834 ср.
+  MSD RADIX SORT | 1.93 мс | 0 ср.
+  MSD RADIX + QUICK | 1.77 мс | 8617 ср.
+
+N=2100 (Обратно отсорт.)
+  QUICKSORT | 8.09 мс | 254964 ср.
+  MERGESORT | 5.22 мс | 17946 ср.
+  STRING QUICKSORT | 2.48 мс | 19081 ср.
+  STRING MERGESORT (LCP) | 5.01 мс | 17946 ср.
+  MSD RADIX SORT | 2.01 мс | 0 ср.
+  MSD RADIX + QUICK | 1.66 мс | 7787 ср.
+
+N=2100 (Почти отсорт.)
+  QUICKSORT | 9.74 мс | 313331 ср.
+  MERGESORT | 5.13 мс | 27578 ср.
+  STRING QUICKSORT | 1.95 мс | 19606 ср.
+  STRING MERGESORT (LCP) | 6.51 мс | 27578 ср.
+  MSD RADIX SORT | 2.02 мс | 0 ср.
+  MSD RADIX + QUICK | 2.06 мс | 7937 ср.
+
+N=2200 (Случайные)
+  QUICKSORT | 11.98 мс | 343875 ср.
+  MERGESORT | 7.69 мс | 30570 ср.
+  STRING QUICKSORT | 3.04 мс | 23281 ср.
+  STRING MERGESORT (LCP) | 8.37 мс | 30570 ср.
+  MSD RADIX SORT | 3.03 мс | 0 ср.
+  MSD RADIX + QUICK | 2.52 мс | 9426 ср.
+
+N=2200 (Обратно отсорт.)
+  QUICKSORT | 9.05 мс | 275605 ср.
+  MERGESORT | 5.67 мс | 18747 ср.
+  STRING QUICKSORT | 2.46 мс | 20170 ср.
+  STRING MERGESORT (LCP) | 5.38 мс | 18747 ср.
+  MSD RADIX SORT | 2.68 мс | 0 ср.
+  MSD RADIX + QUICK | 1.79 мс | 8161 ср.
+
+N=2200 (Почти отсорт.)
+  QUICKSORT | 9.86 мс | 328981 ср.
+  MERGESORT | 5.53 мс | 29066 ср.
+  STRING QUICKSORT | 2.06 мс | 20674 ср.
+  STRING MERGESORT (LCP) | 6.10 мс | 29066 ср.
+  MSD RADIX SORT | 2.16 мс | 0 ср.
+  MSD RADIX + QUICK | 1.83 мс | 8345 ср.
+
+N=2300 (Случайные)
+  QUICKSORT | 11.01 мс | 355875 ср.
+  MERGESORT | 6.67 мс | 32234 ср.
+  STRING QUICKSORT | 2.70 мс | 26480 ср.
+  STRING MERGESORT (LCP) | 6.80 мс | 32234 ср.
+  MSD RADIX SORT | 2.16 мс | 0 ср.
+  MSD RADIX + QUICK | 2.14 мс | 9742 ср.
+
+N=2300 (Обратно отсорт.)
+  QUICKSORT | 8.84 мс | 304338 ср.
+  MERGESORT | 5.37 мс | 19436 ср.
+  STRING QUICKSORT | 2.10 мс | 21281 ср.
+  STRING MERGESORT (LCP) | 5.93 мс | 19436 ср.
+  MSD RADIX SORT | 2.21 мс | 0 ср.
+  MSD RADIX + QUICK | 1.87 мс | 8526 ср.
+
+N=2300 (Почти отсорт.)
+  QUICKSORT | 10.03 мс | 345601 ср.
+  MERGESORT | 6.11 мс | 30501 ср.
+  STRING QUICKSORT | 2.16 мс | 21609 ср.
+  STRING MERGESORT (LCP) | 6.35 мс | 30501 ср.
+  MSD RADIX SORT | 2.17 мс | 0 ср.
+  MSD RADIX + QUICK | 1.86 мс | 8735 ср.
+
+N=2400 (Случайные)
+  QUICKSORT | 12.26 мс | 371849 ср.
+  MERGESORT | 6.63 мс | 33886 ср.
+  STRING QUICKSORT | 3.05 мс | 26967 ср.
+  STRING MERGESORT (LCP) | 6.91 мс | 33886 ср.
+  MSD RADIX SORT | 2.21 мс | 0 ср.
+  MSD RADIX + QUICK | 2.11 мс | 10419 ср.
+
+N=2400 (Обратно отсорт.)
+  QUICKSORT | 9.33 мс | 323867 ср.
+  MERGESORT | 5.29 мс | 20263 ср.
+  STRING QUICKSORT | 2.24 мс | 22397 ср.
+  STRING MERGESORT (LCP) | 5.59 мс | 20263 ср.
+  MSD RADIX SORT | 2.50 мс | 0 ср.
+  MSD RADIX + QUICK | 1.90 мс | 8908 ср.
+
+N=2400 (Почти отсорт.)
+  QUICKSORT | 11.48 мс | 357959 ср.
+  MERGESORT | 6.48 мс | 32154 ср.
+  STRING QUICKSORT | 2.78 мс | 25057 ср.
+  STRING MERGESORT (LCP) | 6.83 мс | 32154 ср.
+  MSD RADIX SORT | 2.30 мс | 0 ср.
+  MSD RADIX + QUICK | 1.92 мс | 9084 ср.
+
+N=2500 (Случайные)
+  QUICKSORT | 11.74 мс | 394348 ср.
+  MERGESORT | 6.72 мс | 35714 ср.
+  STRING QUICKSORT | 4.68 мс | 29145 ср.
+  STRING MERGESORT (LCP) | 10.75 мс | 35714 ср.
+  MSD RADIX SORT | 2.89 мс | 0 ср.
+  MSD RADIX + QUICK | 2.60 мс | 10431 ср.
+
+N=2500 (Обратно отсорт.)
+  QUICKSORT | 11.06 мс | 348723 ср.
+  MERGESORT | 5.97 мс | 21037 ср.
+  STRING QUICKSORT | 3.04 мс | 23455 ср.
+  STRING MERGESORT (LCP) | 6.29 мс | 21037 ср.
+  MSD RADIX SORT | 2.37 мс | 0 ср.
+  MSD RADIX + QUICK | 2.02 мс | 9288 ср.
+
+N=2500 (Почти отсорт.)
+  QUICKSORT | 12.24 мс | 373033 ср.
+  MERGESORT | 9.58 мс | 33889 ср.
+  STRING QUICKSORT | 2.89 мс | 23906 ср.
+  STRING MERGESORT (LCP) | 8.95 мс | 33889 ср.
+  MSD RADIX SORT | 2.70 мс | 0 ср.
+  MSD RADIX + QUICK | 2.65 мс | 9489 ср.
+
+N=2600 (Случайные)
+  QUICKSORT | 12.58 мс | 408771 ср.
+  MERGESORT | 6.83 мс | 37490 ср.
+  STRING QUICKSORT | 3.98 мс | 29301 ср.
+  STRING MERGESORT (LCP) | 10.26 мс | 37490 ср.
+  MSD RADIX SORT | 2.41 мс | 0 ср.
+  MSD RADIX + QUICK | 2.60 мс | 11171 ср.
+
+N=2600 (Обратно отсорт.)
+  QUICKSORT | 12.82 мс | 369067 ср.
+  MERGESORT | 5.68 мс | 22209 ср.
+  STRING QUICKSORT | 2.43 мс | 24445 ср.
+  STRING MERGESORT (LCP) | 6.15 мс | 22209 ср.
+  MSD RADIX SORT | 2.49 мс | 0 ср.
+  MSD RADIX + QUICK | 2.19 мс | 9648 ср.
+
+N=2600 (Почти отсорт.)
+  QUICKSORT | 15.92 мс | 395062 ср.
+  MERGESORT | 7.97 мс | 35883 ср.
+  STRING QUICKSORT | 3.39 мс | 24487 ср.
+  STRING MERGESORT (LCP) | 8.12 мс | 35883 ср.
+  MSD RADIX SORT | 2.47 мс | 0 ср.
+  MSD RADIX + QUICK | 2.09 мс | 9947 ср.
+
+N=2700 (Случайные)
+  QUICKSORT | 14.18 мс | 423309 ср.
+  MERGESORT | 7.67 мс | 39243 ср.
+  STRING QUICKSORT | 3.14 мс | 29807 ср.
+  STRING MERGESORT (LCP) | 8.50 мс | 39243 ср.
+  MSD RADIX SORT | 2.60 мс | 0 ср.
+  MSD RADIX + QUICK | 2.64 мс | 12255 ср.
+
+N=2700 (Обратно отсорт.)
+  QUICKSORT | 10.94 мс | 388077 ср.
+  MERGESORT | 8.06 мс | 22915 ср.
+  STRING QUICKSORT | 4.11 мс | 25448 ср.
+  STRING MERGESORT (LCP) | 7.10 мс | 22915 ср.
+  MSD RADIX SORT | 2.74 мс | 0 ср.
+  MSD RADIX + QUICK | 2.36 мс | 10015 ср.
+
+N=2700 (Почти отсорт.)
+  QUICKSORT | 12.94 мс | 410803 ср.
+  MERGESORT | 10.74 мс | 37383 ср.
+  STRING QUICKSORT | 4.00 мс | 25974 ср.
+  STRING MERGESORT (LCP) | 11.34 мс | 37383 ср.
+  MSD RADIX SORT | 2.88 мс | 0 ср.
+  MSD RADIX + QUICK | 2.20 мс | 10393 ср.
+
+N=2800 (Случайные)
+  QUICKSORT | 13.70 мс | 448066 ср.
+  MERGESORT | 8.67 мс | 40982 ср.
+  STRING QUICKSORT | 4.14 мс | 30279 ср.
+  STRING MERGESORT (LCP) | 11.10 мс | 40982 ср.
+  MSD RADIX SORT | 3.25 мс | 0 ср.
+  MSD RADIX + QUICK | 3.56 мс | 12852 ср.
+
+N=2800 (Обратно отсорт.)
+  QUICKSORT | 17.14 мс | 412365 ср.
+  MERGESORT | 8.97 мс | 23871 ср.
+  STRING QUICKSORT | 3.30 мс | 26828 ср.
+  STRING MERGESORT (LCP) | 11.02 мс | 23871 ср.
+  MSD RADIX SORT | 3.47 мс | 0 ср.
+  MSD RADIX + QUICK | 3.00 мс | 10393 ср.
+
+N=2800 (Почти отсорт.)
+  QUICKSORT | 17.69 мс | 422953 ср.
+  MERGESORT | 9.16 мс | 38349 ср.
+  STRING QUICKSORT | 3.59 мс | 27340 ср.
+  STRING MERGESORT (LCP) | 10.89 мс | 38349 ср.
+  MSD RADIX SORT | 3.14 мс | 0 ср.
+  MSD RADIX + QUICK | 2.83 мс | 10832 ср.
+
+N=2900 (Случайные)
+  QUICKSORT | 16.65 мс | 454319 ср.
+  MERGESORT | 8.11 мс | 42741 ср.
+  STRING QUICKSORT | 3.66 мс | 30628 ср.
+  STRING MERGESORT (LCP) | 9.38 мс | 42741 ср.
+  MSD RADIX SORT | 2.95 мс | 0 ср.
+  MSD RADIX + QUICK | 2.76 мс | 13419 ср.
+
+N=2900 (Обратно отсорт.)
+  QUICKSORT | 12.57 мс | 428115 ср.
+  MERGESORT | 6.95 мс | 24757 ср.
+  STRING QUICKSORT | 3.03 мс | 27677 ср.
+  STRING MERGESORT (LCP) | 7.08 мс | 24757 ср.
+  MSD RADIX SORT | 2.96 мс | 0 ср.
+  MSD RADIX + QUICK | 2.67 мс | 10724 ср.
+
+N=2900 (Почти отсорт.)
+  QUICKSORT | 13.47 мс | 449694 ср.
+  MERGESORT | 7.76 мс | 40174 ср.
+  STRING QUICKSORT | 3.00 мс | 28063 ср.
+  STRING MERGESORT (LCP) | 8.33 мс | 40174 ср.
+  MSD RADIX SORT | 2.79 мс | 0 ср.
+  MSD RADIX + QUICK | 2.37 мс | 11287 ср.
+
+N=3000 (Случайные)
+  QUICKSORT | 14.31 мс | 470461 ср.
+  MERGESORT | 10.11 мс | 44558 ср.
+  STRING QUICKSORT | 4.54 мс | 35333 ср.
+  STRING MERGESORT (LCP) | 11.39 мс | 44558 ср.
+  MSD RADIX SORT | 3.32 мс | 0 ср.
+  MSD RADIX + QUICK | 3.04 мс | 14113 ср.
+
+N=3000 (Обратно отсорт.)
+  QUICKSORT | 15.82 мс | 458198 ср.
+  MERGESORT | 6.78 мс | 25916 ср.
+  STRING QUICKSORT | 2.89 мс | 28797 ср.
+  STRING MERGESORT (LCP) | 7.21 мс | 25916 ср.
+  MSD RADIX SORT | 2.86 мс | 0 ср.
+  MSD RADIX + QUICK | 2.43 мс | 11113 ср.
+
+N=3000 (Почти отсорт.)
+  QUICKSORT | 11.89 мс | 434140 ср.
+  MERGESORT | 7.85 мс | 41372 ср.
+  STRING QUICKSORT | 3.49 мс | 29644 ср.
+  STRING MERGESORT (LCP) | 8.40 мс | 41372 ср.
+  MSD RADIX SORT | 2.88 мс | 0 ср.
+  MSD RADIX + QUICK | 2.49 мс | 11746 ср.
+
